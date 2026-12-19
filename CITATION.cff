@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Paper in preparation; please check OSF/GitHub for updates."
+title: "EmotiView: Neural-Autonomic Synchrony in Conscious Emotional Processing"
+abstract: "Master's thesis / paper in preparation: EV1 pilot (N=5, EEG/ECG/EDA/fNIRS) validating a Nextflow AnalysisToolbox pipeline, and EV2 group-level re-analysis of the public DEAP dataset (N=32) testing hypotheses on emotional modulation of multimodal physiology."
+authors:
+  - given-names: "Cagatay Özcan Jagiello"
+    family-names: "Gutt"
+    orcid: "https://orcid.org/0000-0002-1774-532X"
+repository-code: "https://github.com/CGutt-hub/EmotiView"
+url: "https://osf.io/gwfyn/overview"
+version: "0.1.0-in-preparation"
+date-released: "2026-12-19"
+keywords:
+  - EEG
+  - autonomic nervous system
+  - emotion
+  - DEAP
+  - Nextflow
+  - embodied cognition
+# licence: intentionally omitted - not yet decided by the author (default copyright applies)
